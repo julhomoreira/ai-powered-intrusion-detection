@@ -1,0 +1,59 @@
+{
+    "project_name": "AI-Powered Intrusion Detection",
+    "model_version": "1.0.0",
+    "model_name": "Optimised Random Forest",
+    "features": [
+        "login_hour",
+        "login_attempts",
+        "failed_logins",
+        "unknown_ip",
+        "unknown_device",
+        "mfa_enabled",
+        "failure_rate"
+    ],
+    "threshold": 0.35,
+    "class_labels": {
+        "0": "Normal",
+        "1": "Malicious"
+    },
+    "hyperparameters": {
+        "class_weight": null,
+        "max_depth": 15,
+        "min_samples_leaf": 5,
+        "n_estimators": 100
+    },
+    "created_at": "2026-12-31T18:07:39.899285+00:00",
+    "software_versions": {
+        "python": "3.14.2",
+        "pandas": "3.1.2",
+        "numpy": "2.6.0",
+        "scikit_learn": "1.10.0",
+        "joblib": "1.6.0"
+    },
+    "validation_metrics": {
+        "Accuracy": 0.9853333333333333,
+        "Precision": 0.9571428571428572,
+        "Recall": 0.8933333333333333,
+        "F1-Score": 0.9241379310344827
+    },
+    "test_metrics": {
+        "Model": "Optimised Random Forest",
+        "Threshold": 0.35,
+        "Accuracy": 0.9806666666666667,
+        "Precision": 0.9290780141843972,
+        "Recall": 0.8733333333333333,
+        "F1-Score": 0.9003436426116839,
+        "ROC-AUC": 0.9854518518518519,
+        "Average Precision": 0.9593362767705289,
+        "True Positives": 131,
+        "True Negatives": 1340,
+        "False Positives": 10,
+        "False Negatives": 19,
+        "False Positive Rate": 0.007407407407407408,
+        "False Negative Rate": 0.12666666666666668
+    },
+    "dataset_type": "Synthetic",
+    "training_records": 7000,
+    "validation_records": 1500,
+    "test_records": 1500
+}
