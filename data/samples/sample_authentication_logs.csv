@@ -1,0 +1,12 @@
+event_id,login_hour,login_attempts,failed_logins,unknown_ip,unknown_device,mfa_enabled
+AUTH-TEST-001,9,4,0,0,0,1
+AUTH-TEST-002,2,85,80,1,1,0
+AUTH-TEST-003,14,8,2,0,0,1
+AUTH-TEST-004,4,65,60,1,1,0
+AUTH-TEST-005,18,12,3,0,1,1
+AUTH-TEST-006,1,45,42,1,0,0
+AUTH-TEST-007,11,6,1,0,0,1
+AUTH-TEST-008,23,20,12,1,1,1
+AUTH-TEST-009,16,10,2,0,0,1
+AUTH-TEST-010,3,95,91,1,1,0
+

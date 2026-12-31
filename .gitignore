@@ -179,3 +179,24 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+
+# ==================================================
+# AI-Powered Intrusion Detection - Project Specific
+# ==================================================
+
+# Generated security reports
+/reports/
+
+# Local environment secrets
+.env.*
+!.env.example
+
+# Local IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
